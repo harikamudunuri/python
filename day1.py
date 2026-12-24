@@ -44,12 +44,91 @@ a,b,c,d = 9,4.5,'codegnan',True
 print(d)
 #a,b,c,d = 9,4.5,'codegnan',true #raises NameError
 #print(d)
-"""
+
 a,b,c = "codegnan",9,45
 print(a)
 #Identifiers --> Names given to variables,functions,classes,modules.....
 #they also follow the rules of variables...
 
+#literals,punctuators,operators
+#literals --> These are the constants assigned to a variables
+name = "codegnan"
+age = 9
+price = 45.54
+validation = True
+print(price)
+print(type(price))#returns the datatype of an object
+print(type(validation))
+#punctuators --> They help us in storing the data--> [],(),{}
+#[] --> Lists,() --> Tuples,{}-->dictionaries and sets
+
+#operators --> operators perform operators over operands
+#+,-,*,/,**,% (modulus),//
+
+price = 1250
+discount = 0.10
+tax = 0.05
+final_bill =price*(1-discount)+ (price*(1-discount))*tax
+print(final_bill)
+
+
+#Datatypes --> Built-in-datatypes --> Numeric datatypes,Boolean datatype
+#None type,Sequences (collections) --> Strings,Lists,Tuples,Sets,Dictionaries (mapping)
+#python by default allows type (Implicit)
+
+#Numeric --> int,float,complex
+#integer -->fixed quantities 0-9 --> base10
+age = 32
+print(age)
+print(type(age))
+
+#float --> discount,prices,temp,pressure,humidity...
+discount = 0.5
+temperature = 33.5
+pressure = 1.56
+rainfall = 12.5
+print(rainfall)
+print(type(rainfall))
+
+#complex --> real and imaginary(r+j)
+data = 2+i4
+print(data)
+#so i is not needed we use j0
+
+data = 2+3j
+print(data)
+print(type(data))
+
+#Boolean --> Va;idations True/False
+valid = True
+print(valid)
+print(type(valid))
+
+#Typecasting --> Converting one type to another type
+#int -->float,complex,bool
+#Every built.in datatype is a built in function...
+age =9
+b = float(age)
+print(b)
+print(type(b))
+c=float()
+print(c)
+d=complex(age)#converting to complex type...
+print(d)
+e = bool(age) #bool(anything) --> True,bool(nothing) --> False
+print(e)
+print(type(e))
+
+temp = 5.6
+b = int(temp)
+print(b)
+print(type(b))
+c=complex(temp)
+print(c)
+d=bool(temp)
+print(d)
+print(type(d))
+"""
 
 
 
